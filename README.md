@@ -67,11 +67,8 @@ FastAPI REST API
 
 See also:
 
-- [Product Requirements](docs/prd-finance-assistant.md)
-- [Agent Architecture](docs/finance-agent-architecture.md)
 - [Run Instructions](docs/run-project.md)
 - [Demo Walkthrough](docs/demo-walkthrough.md)
-- [Resume Summary](docs/resume-project-summary.md)
 
 ## Example Questions
 
