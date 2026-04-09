@@ -1,0 +1,42 @@
+# Environment and local config
+.env
+.env.local
+frontend/.env
+.venv/
+
+# Private local docs
+development_docs/
+docs/prd-finance-assistant.md
+docs/resume-project-summary.md
+docs/finance-agent-architecture.md
+
+# Python caches
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# IDE and OS files
+.idea/
+.DS_Store
+
+# Logs
+*.log
+data/*.log
+
+# Local databases
+data/*.db
+data/*.sqlite
+tests/*.db
+
+# Generated media
+data/generated_audio/
+
+# Optional local image artifacts
+data/*.jpg
+data/*.jpeg
+data/*.png
